@@ -7,3 +7,9 @@ nota5 = float(input("Ingrese nota 5: "))
 
 promedio = (nota1 + nota2 + nota3 + nota4 + nota5) / 5
 print(f"El promedio de las notas es: {promedio}")   
+
+if promedio >= 12:
+    print("Estado: !Aprobado!")
+
+else:
+    print("Estado: !Reprobado!")
